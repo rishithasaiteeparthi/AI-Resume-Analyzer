@@ -1,0 +1,2 @@
+We need a backend engineer with Python, FastAPI, PostgreSQL, Docker, Kubernetes,
+Terraform and AWS experience. Knowledge of Kafka and CI/CD is a plus.

@@ -1,0 +1,23 @@
+Jane Doe
+jane.doe@example.com | +1 415-555-0134
+linkedin.com/in/janedoe | github.com/janedoe
+
+SUMMARY
+Backend engineer with 5 years of experience building scalable APIs.
+
+EXPERIENCE
+Software Engineer, Acme Corp (2020-2024)
+- Built REST APIs in Python and FastAPI serving 2M users
+- Reduced query latency by 40% by optimizing PostgreSQL indexes
+- Deployed services with Docker and Kubernetes on AWS
+- Led a team of 4 engineers and mentored 2 juniors
+- Implemented CI/CD pipelines with GitHub Actions, cutting release time by 60%
+
+EDUCATION
+B.Tech in Computer Science, JNTU Kakinada (2016-2020)
+
+SKILLS
+Python, SQL, Docker, Kubernetes, AWS, Git, Linux, Agile, pytest
+
+PROJECTS
+- Developed a Flask-based expense tracker with 500+ users
