@@ -7,7 +7,7 @@ Extend ``SKILLS`` to cover your own domain.
 from __future__ import annotations
 
 import re
-from functools import lru_cache
+from functools import cache
 
 SKILLS: dict[str, tuple[str, ...]] = {
     "python": ("python", "python3"),
@@ -64,7 +64,7 @@ STOPWORDS = frozenset(
 )
 
 
-@lru_cache(maxsize=None)
+@cache
 def _alias_pattern(alias: str) -> re.Pattern[str]:
     # Lookarounds (not \b) so aliases like "c++", "c#" and "node.js" match correctly.
     return re.compile(rf"(?<![\w+#.]){re.escape(alias)}(?![\w+#]|\.\w)", re.IGNORECASE)
