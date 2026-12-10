@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import tempfile
 from pathlib import Path
 
 TEXT_SUFFIXES = {".txt", ".md", ".text"}
@@ -31,6 +32,15 @@ def extract_text(path: str | Path) -> str:
     raise ResumeParseError(
         f"Unsupported file type '{suffix}'. Use .pdf, .docx, .txt or .md."
     )
+
+
+def extract_text_from_bytes(data: bytes, filename: str) -> str:
+    """Extract text from uploaded file content (used by the web app)."""
+    suffix = Path(filename).suffix.lower()
+    with tempfile.TemporaryDirectory() as tmp:
+        path = Path(tmp) / f"resume{suffix}"
+        path.write_bytes(data)
+        return extract_text(path)
 
 
 def _read_pdf(file: Path) -> str:
